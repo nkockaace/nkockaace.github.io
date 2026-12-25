@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>利星精品影业_影视投资制作公司_短片广告电影出品</title>
+<meta name="description" content="利星精品影业专注精品短片、品牌广告与院线电影的策划制作，提供影视投资、导演孵化与全流程制片服务，助力创作者用影像讲述动人故事。">
+<meta name="keywords" content="利星精品影业,影视投资,影视制作公司,短片出品,品牌广告片">
+<meta name="author" content="利星精品影业">
+<meta property="og:title" content="利星精品影业_影视投资制作公司_短片广告电影出品">
+<meta property="og:description" content="利星精品影业专注精品短片、品牌广告与院线电影的策划制作与投资发行，提供全流程制片服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.lixingfilm.example/">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2a6f97;
+  --accent:#f2a541;
+  --accent-2:#e0663b;
+  --ink:#1a2230;
+  --ink-2:#45536a;
+  --line:#d9e1ea;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,58,95,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1vw,16px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:clamp(1.05rem,2.3vw,1.35rem);
+  letter-spacing:.06em;color:var(--brand);
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(42,111,151,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:1.4rem;flex-wrap:wrap}
+.nav a{
+  font-size:.95rem;color:var(--ink-2);padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1f3a5f 0%,#2a6f97 60%,#3d8db8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,165,65,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.5rem 0 5rem}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.25;letter-spacing:.02em;margin-bottom:1rem}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.12rem);color:rgba(255,255,255,.9);max-width:34em;margin-bottom:1.6rem}
+.btn-row{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:0;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#2a1a05;box-shadow:0 8px 20px rgba(242,165,65,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,165,65,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.85)}
+
+/* Sections */
+section{padding:3.5rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--brand);margin-bottom:.6rem;letter-spacing:.01em}
+.section-head p{color:var(--ink-2)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem}
+
+.alt{background:#eaf1f7}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,58,95,.16)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;gap:.55rem}
+.card-body h3{font-size:1.05rem;color:var(--brand)}
+.card-body p{font-size:.92rem;color:var(--ink-2)}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand-2);
+  background:#e6f0f8;border-radius:999px;padding:.15rem .65rem;
+}
+.meta{font-size:.8rem;color:#7b8ba1;margin-top:auto;display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.88rem;min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand-2);color:#fff;
+  padding:.45rem 1.1rem;font-size:.86rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand)}
+.empty-hint{
+  padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h3{font-size:1.25rem;color:var(--brand);margin-bottom:.7rem}
+.split p{color:var(--ink-2);margin-bottom:.8rem}
+.check-list li{
+  position:relative;padding-left:1.5rem;margin-bottom:.5rem;color:var(--ink-2);font-size:.94rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;color:var(--accent-2);font-weight:800;
+}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.tl-item h3{font-size:1rem;color:var(--brand);margin-bottom:.25rem}
+.tl-item p{font-size:.9rem;color:var(--ink-2)}
+.tl-item time{font-size:.78rem;color:var(--accent-2);font-weight:700;letter-spacing:.05em}
+
+/* Team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.member{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  text-align:center;box-shadow:var(--shadow);transition:transform .2s;
+}
+.member:hover{transform:translateY(-4px)}
+.member img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid #e6f0f8}
+.member h3{font-size:1.02rem;color:var(--brand)}
+.member .role{font-size:.8rem;color:var(--brand-2);font-weight:600;margin-bottom:.5rem}
+.member p{font-size:.88rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent-2);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:20rem}
+.faq-a .inner{padding:0 1.2rem 1.1rem}
+
+/* Interaction bar */
+.interact{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem}
+.i-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.45rem 1rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.i-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.i-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.i-btn.liked{background:var(--accent-2);color:#fff;border-color:var(--accent-2)}
+
+/* CTA / contact */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:18px;padding:2.6rem 2rem;text-align:center;margin:1rem 0 3rem;
+}
+.cta h2{font-size:clamp(1.3rem,4.6vw,3rem);color:#fff;margin-bottom:.7rem}
+.cta p{color:rgba(255,255,255,.88);margin-bottom:1.4rem;max-width:40rem;margin-left:auto;margin-right:auto}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;z-index:200;opacity:0;transition:transform .28s,opacity .28s;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(31,58,95,.32);z-index:100;
+}
+.to-top.show{display:grid;place-items:center}
+
+/* Footer */
+.site-footer{background:#152438;color:#c3d0de;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.footer-grid li{margin-bottom:.35rem}
+.footer-grid a{color:#c3d0de;transition:color .18s}
+.footer-grid a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fa2b8;font-size:.82rem;
+}
+
+/* Media queries */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3.6rem}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .grid-3,.team{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .nav.open{max-height:24rem}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 5vw 1rem}
+  .nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.team,.split{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">星</span>
+      利星精品影业
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于利星</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#service">制作服务</a></li>
+        <li><a href="#news">影业动态</a></li>
+        <li><a href="#team">创作团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>利星精品影业：让每一个好故事，都被<span>银幕看见</span></h1>
+        <p class="lead">利星精品影业是一家以内容为核心的影视投资与制作机构，专注精品短片、品牌广告、网络剧与院线电影的全流程出品。我们相信影像的温度来自真实的表达，也来自严谨的工业标准。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <a class="btn btn-ghost" href="#contact">洽谈影视合作</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="影业数据概览">
+        <div class="stat"><b>126+</b><span>出品与联合制作项目</span></div>
+        <div class="stat"><b>9.4亿</b><span>全网累计播放量</span></div>
+        <div class="stat"><b>38项</b><span>国内外展映与奖项</span></div>
+        <div class="stat"><b>17城</b><span>拍摄与发行网络</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About Lixing</span>
+        <h2>关于利星精品影业</h2>
+        <p>利星精品影业成立于内容浪潮之中，以"精品"作为立身之本。我们不以数量取胜，而用作品口碑沉淀品牌资产，把影视投资的专业判断与创作团队的审美理想放在同一张案头。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="利星精品影业摄制组在片场调试电影摄影机" loading="lazy">
+        <div>
+          <h3>以制片工业标准，托举创作自由</h3>
+          <p>在利星精品影业，每一个项目都从剧本评估开始，经过预算模型、制片排期、视觉开发和后期质检四个阶段。我们为导演保留创作空间，也为投资方守住风险边界。</p>
+          <p>从一支十五秒的品牌短片，到一部九十分钟的院线电影，利星精品影业采用同一套质量控制清单，让不同体量的作品都拥有稳定的完成度。</p>
+          <ul class="check-list" style="margin-top:.8rem">
+            <li>剧本初审到定稿平均周期控制在 30 天内</li>
+            <li>制片预算精确到分镜与场次的可视化表格</li>
+            <li>后期调色、混音、字幕与技审全链条自有团队</li>
+            <li>发行阶段提供分账模型与渠道投放建议</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works with filter + search -->
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>利星精品影业代表作品</h2>
+        <p>作品是我们最直接的名片。以下为利星精品影业近年参与投资与制作的精选项目，可按类型筛选，也可通过关键词快速检索。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="film" aria-pressed="false">院线电影</button>
+        <button class="chip" data-cat="short" aria-pressed="false">精品短片</button>
+        <button class="chip" data-cat="ad" aria-pressed="false">品牌广告</button>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索作品名称或类型" aria-label="搜索作品">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid grid-3" id="worksGrid">
+        <article class="card" data-cat="film" data-title="长夜灯火 院线电影">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="电影《长夜灯火》在雨夜街道拍摄的电影院线剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">院线电影</span>
+            <h3>长夜灯火</h3>
+            <p>一部关于小城夜班司机的公路叙事，利星精品影业担任联合出品与后期制片，入围三个国际华语影展。</p>
+            <div class="meta"><span>2025 年</span><span>时长 104 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-title="潮汐之间 精品短片">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80" alt="短片《潮汐之间》海边日出时摄影师架设机位的画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">精品短片</span>
+            <h3>潮汐之间</h3>
+            <p>以渔村三代人的沉默对话为线索，利星精品影业独立出品，全片采用自然光拍摄，获年度短片单元评委会特别推荐。</p>
+            <div class="meta"><span>2025 年</span><span>时长 18 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ad" data-title="静谧之声 品牌广告">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="品牌广告片《静谧之声》中电影放映厅的观影场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌广告</span>
+            <h3>静谧之声</h3>
+            <p>为音频品牌打造的三十秒品牌广告，利星精品影业负责创意脚本、拍摄执行与声音设计，上线首周转化提升显著。</p>
+            <div class="meta"><span>2026 年</span><span>时长 30 秒</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="film" data-title="第七封来信 院线电影">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="院线电影《第七封来信》的胶片放映机特写画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">院线电影</span>
+            <h3>第七封来信</h3>
+            <p>利星精品影业参与前期剧本开发与资金搭建的年代爱情电影，以手写信件串联两个时代的记忆。</p>
+            <div class="meta"><span>2024 年</span><span>时长 96 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-title="白日焰火手记 精品短片">
+          <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=800&q=80" alt="短片《白日焰火手记》导演在现场翻看分镜脚本的工作照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">精品短片</span>
+            <h3>白日焰火手记</h3>
+            <p>青年导演扶持计划成果，利星精品影业提供全流程制片支持，讲述一名烟火师与城市夜空的和解。</p>
+            <div class="meta"><span>2026 年</span><span>时长 22 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ad" data-title="远山快线 品牌广告">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="品牌广告《远山快线》中列车驶过山间公路的镜头" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌广告</span>
+            <h3>远山快线</h3>
+            <p>利星精品影业为文旅品牌定制的品牌形象片，团队跨三地取景，以航拍与长镜头呈现山川流动的节奏。</p>
+            <div class="meta"><span>2025 年</span><span>时长 60 秒</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-hint" id="emptyHint" hidden>没有找到匹配的作品，请尝试更换关键词或查看全部类型。</div>
+
+      <div class="interact" aria-label="页面对话互动">
+        <button class="i-btn" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">248</span></button>
+        <button class="i-btn" id="favBtn" aria-pressed="false">☆ 收藏作品</button>
+        <button class="i-btn" id="copyBtn">🔗 复制本页链接</button>
+        <button class="i-btn" id="shareBtn">↗ 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Production Service</span>
+        <h2>利星精品影业制作服务</h2>
+        <p>我们把影视制作拆解为可交付、可验收的模块，让品牌方、平台与创作者都能清楚知道钱花在哪里、成果如何评估。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">前期开发</span>
+            <h3>剧本与创意策划</h3>
+            <p>利星精品影业提供剧本诊断、故事大纲重构、分镜脚本撰写与视觉参考板，帮助项目在开机前就达到可执行状态。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">影视投资</span>
+            <h3>项目评估与资金合作</h3>
+            <p>依托过往项目的成本与回收数据，为投资人提供题材评估、预算拆解与分账预测，降低影视投资的非系统性风险。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">现场制片</span>
+            <h3>拍摄执行与统筹</h3>
+            <p>自有制片主任与场务体系，覆盖堪景、选角、通告、器材调度与保险，确保现场进度与安全双达标。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">后期制作</span>
+            <h3>剪辑调色与声音</h3>
+            <p>利星精品影业后期中心配备调色与混音工位，支持多版本交付，包含竖屏短视频版与影展长片版。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">发行推广</span>
+            <h3>渠道投放与影展申报</h3>
+            <p>协助作品申报国内外影展，并基于平台数据制定上线节奏与宣发物料组合，让好内容触达目标观众。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">人才培养</span>
+            <h3>青年导演孵化</h3>
+            <p>每年开放若干扶持名额，利星精品影业为新人导演提供导师陪跑、器材支持与样片放映，让新鲜表达被看见。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News timeline -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Newsroom</span>
+        <h2>利星精品影业最新动态</h2>
+        <p>招生、开机、展映与获奖，影业的每一个节点都记录在这里。持续更新，见证作品从脚本走向银幕的过程。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="timeline">
+          <article class="tl-item">
+            <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+            <h3>利星精品影业冬季剧本工作坊结营</h3>
+            <p>为期六周的工作坊完成十二部短片的剧本终审，其中四部进入 2027 年开机筹备队列，全部由利星精品影业承担前期开发费用。</p>
+          </article>
+          <article class="tl-item">
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <h3>短片《白日焰火手记》完成国际首映</h3>
+            <p>该片由利星精品影业青年导演扶持计划出品，首映后获得观众票选单元好评，剪辑版本已进入平台上线排期。</p>
+          </article>
+          <article class="tl-item">
+            <time datetime="2026-09-22">2026 年 9 月 22 日</time>
+            <h3>与两家文旅品牌签署年度影像合作</h3>
+            <p>利星精品影业将为合作方提供全年品牌广告及目的地短片制作服务，预计年内完成十二支影片的交付与投放。</p>
+          </article>
+        </div>
+        <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=900&q=80" alt="利星精品影业工作坊现场参与者围绕剧本进行讨论" style="border-radius:14px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Our People</span>
+        <h2>利星精品影业创作团队</h2>
+        <p>作品的成色最终取决于人。利星精品影业的核心团队来自影视制作、品牌传播与发行放映三个领域，兼顾创作与市场。</p>
+      </div>
+      <div class="team">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="利星精品影业总制片人陈砚舟的肖像照" loading="lazy">
+          <h3>陈砚舟</h3>
+          <p class="role">总制片人</p>
+          <p>主导影视投资与立项评估，擅长在有限预算内完成高质量交付。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="利星精品影业艺术总监林知微的肖像照" loading="lazy">
+          <h3>林知微</h3>
+          <p class="role">艺术总监</p>
+          <p>负责视觉开发与调色把控，作品以克制的色彩语言见长。</p>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="利星精品影业后期总监周牧白的肖像照" loading="lazy">
+          <h3>周牧白</h3>
+          <p class="role">后期总监</p>
+          <p>统筹剪辑、声音与技审流程，确保多版本交付的质量一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于利星精品影业的常见问题</h2>
+        <p>初次合作的客户与创作者常问的几件事，我们在这里集中答复。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">利星精品影业能承接哪些类型的项目？</button>
+          <div class="faq-a"><div class="inner">我们承接院线电影、网络剧、精品短片与品牌广告四类项目，也可只承接前期开发、后期制作或发行推广等单一段落，按需求灵活组合。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何与利星精品影业启动影视投资合作？</button>
+          <div class="faq-a"><div class="inner">建议先提供项目简介或剧本大纲，我们会在五个工作日内给出初步评估意见与预算区间，双方确认后再进入详细的投资条款沟通。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青年导演扶持计划如何申请？</button>
+          <div class="faq-a"><div class="inner">每年开放两次招募，提交个人作品集与短片创意方向即可。入选者将获得导师陪跑、器材支持与样片放映机会，制作费用由利星精品影业承担。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">项目交付包含哪些版本与物料？</button>
+          <div class="faq-a"><div class="inner">标准交付包含正片、横竖屏剪辑版、片花、剧照与字幕文件。需要额外输出影展版本或海外字幕版的，可在合同中单独约定。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>和利星精品影业一起，把下一个故事拍出来</h2>
+        <p>无论你手里是完整的剧本、一个模糊的创意，还是一段还未被剪接的素材，都欢迎与我们聊聊。利星精品影业的制片团队会在两个工作日内回复。</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" href="mailto:hello@lixingfilm.example">发送项目合作邮件</a>
+          <button class="btn btn-ghost" id="shareBtn2">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>利星精品影业</h3>
+        <p>以精品为标准的影视投资与制作机构，提供从开发到发行的全流程服务。</p>
+      </div>
+      <div>
+        <h3>业务方向</h3>
+        <ul>
+          <li><a href="#works">院线电影出品</a></li>
+          <li><a href="#service">品牌广告制作</a></li>
+          <li><a href="#service">影视投资评估</a></li>
+          <li><a href="#service">青年导演孵化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于利星</a></li>
+          <li><a href="#news">影业动态</a></li>
+          <li><a href="#team">创作团队</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：hello@lixingfilm.example</li>
+          <li>合作洽谈：09:30 - 18:30</li>
+          <li>制片中心：城西创意园 B 座</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 利星精品影业 保留所有权利</span>
+      <span>影像有温度 · 制作有标准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"利星精品影业",
+  "alternateName":"Lixing Fine Film",
+  "url":"https://www.lixingfilm.example/",
+  "logo":"https://www.lixingfilm.example/logo.png",
+  "description":"利星精品影业是以内容为核心的影视投资与制作机构，专注精品短片、品牌广告、网络剧与院线电影的全流程出品。",
+  "email":"hello@lixingfilm.example",
+  "foundingDate":"2016",
+  "areaServed":"CN",
+  "knowsAbout":["影视投资","影视制作","精品短片","品牌广告","院线电影"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"business cooperation",
+    "email":"hello@lixingfilm.example"
+  },
+  "sameAs":["https://www.lixingfilm.example/"]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = ((card.dataset.title || '') + ' ' + card.textContent).toLowerCase();
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(!searchInput.value.trim()){
+      showToast('已显示全部作品');
+    } else {
+      showToast('已按关键词筛选作品');
+    }
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    if(liked) showToast('感谢你的喜欢，已记下这一票');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏作品';
+    showToast(faved ? '已收藏利星精品影业作品页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  function doShare(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href })
+        .then(function(){ showToast('分享成功'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('请复制本页链接分享给朋友');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', doShare);
+  document.getElementById('shareBtn2').addEventListener('click', doShare);
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
